@@ -1,2 +1,65 @@
-# Cybersecurity-Portfolio
-A professional cybersecurity portfolio showcasing hands-on labs, security investigations, risk assessments, network analysis, incident response, Linux, SQL, Python, and SIEM tools.
+# Cybersecurity Portfolio
+
+## Overview
+
+Welcome to my cybersecurity portfolio. This repository is dedicated to showcasing my technical knowledge, hands-on training, practical labs, and cybersecurity projects developed throughout my professional learning journey.
+
+I completed the Google Cybersecurity Professional Certificate in November 2025 and continue to develop my technical skills through independent learning and practical exercises.
+
+## Objective
+
+My objective is to pursue a career in cybersecurity, with a particular interest in security operations, threat detection, incident response, and information security.
+
+## Technical Skills
+
+- Security Monitoring and Analysis
+- Incident Detection and Response
+- Network Security
+- Security Auditing
+- Vulnerability Assessment Fundamentals
+- Risk Management
+- Linux Administration
+- SQL Security Analysis
+- Python Automation
+- Security Information and Event Management (SIEM)
+
+## Tools and Technologies
+
+| Tool | Application |
+| --- | --- |
+| Splunk | Security monitoring and log analysis |
+| Wireshark | Network traffic analysis |
+| Linux | Command-line operations and access management |
+| SQL | Database queries and security investigations |
+| Python | Security automation and scripting |
+
+## Portfolio Projects
+
+The following project categories are currently under development.
+
+| Project | Status |
+| --- | --- |
+| Professional Statement | Pending upload |
+| Security Audit | Pending review |
+| Network Traffic Analysis | Pending review |
+| Linux File Permissions | Pending review |
+| SQL Security Analysis | Pending review |
+| Vulnerability Assessment | Pending review |
+| Incident Handler's Journal | Pending review |
+| Incident Response | Pending review |
+| Python Security Automation | Pending review |
+| SIEM and Security Monitoring | Pending review |
+
+## Certifications
+
+- Google Cybersecurity Professional Certificate
+- Google IT Support Professional Certificate
+
+## Connect With Me
+
+- [GitHub Profile](https://github.com/Akinyanju39)
+- [LinkedIn](https://www.linkedin.com/in/derrick-akinyanju-62a872158/)
+
+---
+
+This portfolio documents my continuous development in cybersecurity through technical training, practical exercises, and independent projects.
