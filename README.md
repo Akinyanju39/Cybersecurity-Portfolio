@@ -43,7 +43,7 @@ The following project categories are currently under development.
 | Security Audit | Pending review |
 | Network Traffic Analysis | Pending review |
 | [Linux File Permissions](./01-Linux-File-Permissions) | Published |
-| SQL Security Analysis | Pending review |
+| [SQL Security Analysis](./02-SQL-Security-Analysis) | Published |
 | Vulnerability Assessment | Pending review |
 | Incident Handler's Journal | Pending review |
 | Incident Response | Pending review |
