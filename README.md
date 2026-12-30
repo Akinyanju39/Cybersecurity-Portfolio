@@ -42,7 +42,7 @@ The following project categories are currently under development.
 | Professional Statement | Pending upload |
 | Security Audit | Pending review |
 | Network Traffic Analysis | Pending review |
-| Linux File Permissions | Pending review |
+| Linux File Permissions](./01-Linux-File-Permissions) | Published |
 | SQL Security Analysis | Pending review |
 | Vulnerability Assessment | Pending review |
 | Incident Handler's Journal | Pending review |
