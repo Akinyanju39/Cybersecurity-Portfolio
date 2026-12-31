@@ -44,7 +44,7 @@ The following project categories are currently under development.
 | [Network Traffic Analysis](./03-Network-Traffic-Analysis) | Published |
 | [Linux File Permissions](./01-Linux-File-Permissions) | Published |
 | [SQL Security Analysis](./02-SQL-Security-Analysis) | Published |
-| Vulnerability Assessment | Pending review |
+| [Vulnerability Assessment](./05-Vulnerability-Assessment) | Published |
 | Incident Handler's Journal | Pending review |
 | Incident Response | Pending review |
 | Python Security Automation | Pending review |
