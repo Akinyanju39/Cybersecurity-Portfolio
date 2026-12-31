@@ -12,7 +12,7 @@ The project applies programming and security automation concepts covered in the 
 - Read and modify files using Python.
 - Identify and remove unauthorized IP addresses.
 - Apply conditional statements and loops.
-- Maintain accurate access control lists.
+- Maintain accurate access control lists. 
 - Reduce the potential for human error.
 
 ## Tools and Technologies
