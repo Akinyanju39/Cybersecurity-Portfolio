@@ -40,7 +40,7 @@ The following project categories are currently under development.
 | Project | Status |
 | --- | --- |
 | Professional Statement | Pending upload |
-| Security Audit | Pending review |
+| [Security Audit](./04-Security-Audit) | Published |
 | [Network Traffic Analysis](./03-Network-Traffic-Analysis) | Published |
 | [Linux File Permissions](./01-Linux-File-Permissions) | Published |
 | [SQL Security Analysis](./02-SQL-Security-Analysis) | Published |
