@@ -41,7 +41,7 @@ The following project categories are currently under development.
 | --- | --- |
 | Professional Statement | Pending upload |
 | Security Audit | Pending review |
-| Network Traffic Analysis | Pending review |
+| [Network Traffic Analysis](./03-Network-Traffic-Analysis) | Published |
 | [Linux File Permissions](./01-Linux-File-Permissions) | Published |
 | [SQL Security Analysis](./02-SQL-Security-Analysis) | Published |
 | Vulnerability Assessment | Pending review |
