@@ -46,7 +46,7 @@ The following project categories are currently under development.
 | [SQL Security Analysis](./02-SQL-Security-Analysis) | Published |
 | [Vulnerability Assessment](./05-Vulnerability-Assessment) | Published |
 | [Incident Handler's Journal](./06-Incident-Handlers-Journal) | Published |
-| Incident Response | Pending review |
+| [Incident Response](./07-Incident-Response) | Published |
 | Python Security Automation | Pending review |
 | SIEM and Security Monitoring | Pending review |
 
