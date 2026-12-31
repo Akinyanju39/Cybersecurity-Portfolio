@@ -39,7 +39,7 @@ The following project categories are currently under development.
 
 | Project | Status |
 | --- | --- |
-| Professional Statement | Pending upload |
+| [Professional Statement](./10-Professional-Statement) | Published |
 | [Security Audit](./04-Security-Audit) | Published |
 | [Network Traffic Analysis](./03-Network-Traffic-Analysis) | Published |
 | [Linux File Permissions](./01-Linux-File-Permissions) | Published |
