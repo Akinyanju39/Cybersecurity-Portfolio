@@ -47,7 +47,7 @@ The following project categories are currently under development.
 | [Vulnerability Assessment](./05-Vulnerability-Assessment) | Published |
 | [Incident Handler's Journal](./06-Incident-Handlers-Journal) | Published |
 | [Incident Response](./07-Incident-Response) | Published |
-| Python Security Automation | Pending review |
+| [Python Security Automation](./08-Python-Security-Automation) | Published |
 | SIEM and Security Monitoring | Pending review |
 
 ## Certifications
